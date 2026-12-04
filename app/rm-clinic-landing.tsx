@@ -4,8 +4,9 @@ import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowDown, ArrowRight, ArrowUpRight, MapPin, Menu, MessageCircle, X } from 'lucide-react'
 
-const whatsappNumber = '' // Número de WhatsApp da RM Clinic ainda não informado: usar DDI + DDD + número.
-const whatsappUrl = `https://wa.me/${whatsappNumber}`
+const whatsappNumber = '5554991618520'
+const whatsappMessage = 'Olá! Vim pelo site da RM Clinic e gostaria de agendar uma avaliação.'
+const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`
 const address = 'Rua Minas Gerais, 140, Sala 41 — Centro, Erechim - RS'
 const mapUrl = 'https://www.google.com/maps/search/?api=1&query=Rua+Minas+Gerais+140+Sala+41+Centro+Erechim+RS'
 const instagramUrl = 'https://instagram.com/drarobertamarder'
