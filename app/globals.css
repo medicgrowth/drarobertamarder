@@ -69,10 +69,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brand-dark); ou
 .hero-section { position: relative; isolation: isolate; min-height: 100svh; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-start; padding: 150px clamp(24px, 6vw, 100px) 64px; background: linear-gradient(180deg, var(--brand-studio-top) 0%, var(--brand-studio-mid) 68%, var(--brand-studio-horizon) 75%, var(--brand-studio-floor) 100%); color: var(--brand-dark); }
 .hero-figure { position: absolute; z-index: 1; right: clamp(24px, 7vw, 120px); bottom: 0; height: 82%; }
 .hero-doctor { display: block; height: 100%; width: auto; max-width: min(50vw, 720px); filter: drop-shadow(0 26px 30px rgb(36 51 48 / 0.14)); }
-.hero-copy { position: relative; z-index: 3; max-width: min(760px, 56vw); margin: auto 0; }
+.hero-copy { position: relative; z-index: 3; max-width: min(920px, 66vw); margin: auto 0; }
 .hero-pin { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 28px; padding: 8px 14px; border: 1px solid rgb(36 51 48 / 0.2); border-radius: 999px; background: rgb(250 248 245 / 0.6); color: var(--brand-dark); font-size: 12px; font-weight: 500; letter-spacing: .02em; }
 .hero-pin svg { width: 14px; height: 14px; color: var(--brand-gold); }
-.hero-title { margin: 0; font-family: var(--font-serif); font-size: clamp(3.6rem, 7vw, 7.5rem); font-weight: 300; line-height: 1.02; letter-spacing: -.01em; text-wrap: balance; }
+.hero-title { margin: 0; font-family: var(--font-serif); font-size: clamp(3.2rem, 5vw, 6rem); font-weight: 300; line-height: 1.02; letter-spacing: -.01em; text-wrap: balance; }
 .hero-title-accent { color: var(--brand-gold); font-style: italic; }
 .hero-subtitle { max-width: 470px; margin: 26px 0 0; color: var(--brand-text-soft); font-size: 15px; line-height: 1.75; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
@@ -210,11 +210,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--brand-dark); ou
 .treatment-modal .button { width: 100%; }
 
 @media (min-width: 641px) and (max-height: 620px) {
-  .hero-section { padding-top: 132px; padding-bottom: 40px; }
-  .hero-copy { max-width: min(640px, 56vw); }
-  .hero-title { font-size: clamp(3.4rem, 6.4vw, 5.6rem); }
-  .hero-subtitle { margin-top: 16px; font-size: 14px; }
-  .hero-cta { margin-top: 24px; }
+  .hero-section { padding-top: 96px; padding-bottom: 24px; }
+  .hero-copy { max-width: min(680px, 66vw); }
+  .hero-pin { margin-bottom: 18px; }
+  .hero-title { font-size: clamp(2.8rem, 4.8vw, 4.2rem); }
+  .hero-subtitle { margin-top: 14px; font-size: 14px; }
+  .hero-cta { margin-top: 20px; }
   .hero-figure { height: 88%; right: 6vw; }
   .hero-doctor { max-width: 44vw; }
   .hero-caption { display: none; }
