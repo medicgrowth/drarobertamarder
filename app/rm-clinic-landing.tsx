@@ -124,8 +124,7 @@ export default function RmClinicLanding() {
 
       <section id="inicio" className="hero-section">
         <div className="hero-figure">
-          <img className="hero-doctor" src="/images/dra-roberta-hero-cutout.png" alt="Dra. Roberta Marder sentada em um puff, vestindo conjunto branco" fetchPriority="high" />
-          <span className="hero-floor-shadow" aria-hidden="true" />
+          <img className="hero-doctor" src="/images/dra-roberta-hero-busto.png" alt="Dra. Roberta Marder, de blazer branco" fetchPriority="high" />
         </div>
         <div className="hero-copy">
           <p className="hero-pin"><MapPin aria-hidden="true" />Centro • Erechim, RS</p>
