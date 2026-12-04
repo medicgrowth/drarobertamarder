@@ -7,8 +7,8 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-jakart
 const cormorant = Cormorant_Garamond({ subsets: ['latin'], variable: '--font-cormorant', weight: ['300', '400', '500'], style: ['normal', 'italic'], display: 'swap' })
 
 export const metadata: Metadata = {
-  title: 'Clínica GOA | Dermatologia & Estética Avançada',
-  description: 'Dermatologia e estética avançada na Barra da Tijuca, Rio de Janeiro. Direção médica da Dra. Gabriella Vasconcellos, CRM-RJ 52.78467-2.',
+  title: 'RM Clinic | Estética Avançada em Erechim, RS',
+  description: 'Estética avançada em Erechim, RS. Sob direção da Dra. Roberta Marder, protocolos individualizados para rejuvenescimento, pele e contorno corporal há 10 anos.',
   generator: 'Next.js',
   icons: {
     icon: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#f5f0e8',
+  themeColor: '#f5f2ed',
   width: 'device-width',
   initialScale: 1,
 }

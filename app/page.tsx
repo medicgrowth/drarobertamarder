@@ -1,5 +1,5 @@
-import ClinicGoaLanding from './clinic-goa-landing'
+import RmClinicLanding from './rm-clinic-landing'
 
 export default function Page() {
-  return <ClinicGoaLanding />
+  return <RmClinicLanding />
 }
