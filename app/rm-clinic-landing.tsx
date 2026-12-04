@@ -122,13 +122,12 @@ export default function RmClinicLanding() {
       </header>
 
       <section id="inicio" className="hero-section">
-        <img className="hero-doctor" src={assets.doctor} alt="Dra. Roberta Marder sentada em um puff, vestindo conjunto branco" fetchPriority="high" />
-        <div className="hero-topline">
-          <p>RM CLINIC • ESTÉTICA AVANÇADA • 10 ANOS</p>
-          <p>CENTRO • ERECHIM, RS</p>
+        <div className="hero-figure">
+          <img className="hero-doctor" src="/images/dra-roberta-hero-cutout.png" alt="Dra. Roberta Marder sentada em um puff, vestindo conjunto branco" fetchPriority="high" />
+          <span className="hero-floor-shadow" aria-hidden="true" />
         </div>
         <div className="hero-copy">
-          <p className="hero-kicker">ESTÉTICA AVANÇADA & BELEZA REAL</p>
+          <p className="hero-pin"><MapPin aria-hidden="true" />Centro • Erechim, RS</p>
           <h1 className="hero-title">Autoestima e embelezamento com naturalidade e <em className="hero-title-accent">elegância.</em></h1>
           <p className="hero-subtitle">Há 10 anos promovendo a sua melhor versão através de estética avançada, ciência e protocolos individualizados em Erechim, RS.</p>
           <div className="hero-cta">
@@ -136,7 +135,6 @@ export default function RmClinicLanding() {
             <a href="#tratamentos" className="button button-outline">Conhecer protocolos <ArrowDown aria-hidden="true" /></a>
           </div>
         </div>
-        <span className="hero-side-note">ERECHIM • RIO GRANDE DO SUL</span>
         <span className="hero-caption">DRA. ROBERTA MARDER • RM CLINIC</span>
       </section>
 
